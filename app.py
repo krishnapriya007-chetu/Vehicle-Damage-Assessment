@@ -112,3 +112,5 @@ if uploaded_file is not None:
         - Improves customer transparency  
         """
     )
+def calculate_average(numbers):
+    return sum(numbers) / len(numbers)
